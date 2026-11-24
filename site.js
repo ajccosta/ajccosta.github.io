@@ -91,9 +91,9 @@ var SITE = {
       "id": "r-deqalloc",
       "name": "deqalloc",
       "summary": "Concurrent memory allocator",
-      "status": "review",
-      "year": 2026,
-      "text": "A memory allocator built for concurrent data structures. In most allocators, when one thread frees memory that another thread allocated, the memory is sent back to its owner (a <em>remote free</em>), and under contention that is expensive. deqalloc never returns it. Each thread keeps freed memory locally, and threads that run out steal it from others through work-stealing deques. Across 9 concurrent data structures and 9 memory reclamation schemes, it matches or beats state-of-the-art allocators.",
+      "status": "published",
+      "year": 2027,
+      "text": "A memory allocator built for concurrent data structures. In most allocators, when one thread frees memory that another thread allocated, the memory is sent back to its owner (a <a href=\"https://dl.acm.org/doi/10.1145/3627535.3638491\" target=\"_blank\" rel=\"noopener\"><em>remote free</em></a>), and under contention that is expensive. deqalloc never returns it. Each thread keeps freed memory locally, and threads that run out steal it from others through work-stealing deques. Across 9 concurrent data structures and 9 memory reclamation schemes, it matches or beats state-of-the-art allocators.",
       "meta": [
         [
           "Lang",
@@ -113,8 +113,8 @@ var SITE = {
             "lourenco",
             "kent"
           ],
-          "venue": "Under review",
-          "short": "Review",
+          "venue": "32nd ACM SIGPLAN Annual Symposium on Principles and Practice of Parallel Programming",
+          "short": "PPoPP '27",
           "links": []
         }
       ]
