@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ajccosta.gamehub",
+      "sha256_cert_fingerprints": [
+        "AE:A1:BD:21:18:4E:37:28:A1:B7:6F:75:F2:9D:C4:34:9B:79:67:CD:0B:32:33:43:47:F9:D0:7D:9D:5B:79:E9"
+      ]
+    }
+  }
+]
